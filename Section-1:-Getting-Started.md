@@ -54,3 +54,5 @@ With containers you still have your host OS, we utilize the built in container s
 It all depends on the OS you run.
 
 Go ahead to the [Docker Doc's](https://www.docker.com/) to see requirements and specifications.
+
+Installation: [Read More](https://docs.docker.com/desktop/install/windows-install/)
