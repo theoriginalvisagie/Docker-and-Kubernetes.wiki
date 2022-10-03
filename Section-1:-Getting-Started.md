@@ -36,7 +36,7 @@ Can we not solve the same problem with virtual machines?
 
 With a virtual machine, your "virtual" computer is installed on top of your base version of your machine's operating system. Since it is an "encapsulated" system, you do in some way mimic what containers do.
 
-### The Problems:
+### The Problems with Virtual Machines:
  - Every Virtual Machine is a stand alone machine running on top of your machine.
  - A ton of wasted space and resources consumed.
  - Every instance of a virtual machine install the OS from scratch.
@@ -48,3 +48,9 @@ With containers you still have your host OS, we utilize the built in container s
  - Minimal disc space consumption.
  - Sharing, rebuilding and distribution made easy.
  - Encapsulated apps/environments. 
+
+# Docker Set Up.
+
+It all depends on the OS you run.
+
+Go ahead to the [Docker Doc's](https://www.docker.com/) to see requirements and specifications.
