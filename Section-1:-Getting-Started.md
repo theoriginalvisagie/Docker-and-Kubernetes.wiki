@@ -20,5 +20,12 @@ Docker simplifies the creation and management of such containers.
 
 Why do we need containers in software development? The question to as is: Why would we want independent , standardized "application packages"?
 
-One of the main use cases are as follows:
+A Couple of use cases are as follows:
  - we often have different development & production environments. 
+ - We want to build and test in exactly the same environment as we later run our app.
+ - You can run your code in different versions of languages.
+ - Prevents clashing versions of code.
+
+Docker containers can be set up to use specific versions of your code and ensures that the versions are the same between your local and production environments. 
+
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/67701001/193643139-90f04a1d-2330-4679-a88c-87889b3f126b.png)
