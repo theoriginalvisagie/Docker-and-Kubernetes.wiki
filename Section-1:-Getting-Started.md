@@ -56,3 +56,16 @@ It all depends on the OS you run.
 Go ahead to the [Docker Doc's](https://www.docker.com/) to see requirements and specifications.
 
 Installation: [Read More](https://docs.docker.com/desktop/install/windows-install/)
+
+If you are facing any difficulties installing Docker, you can have a look at this [playground](https://labs.play-with-docker.com/)
+
+# Docker overview.
+We have installed the Docker Engine. Docker Desktop installed it for us. The reason why we installed the Virtual Machine is because chances are good your native system does not support Docker so the VM is there just to run Docker.
+
+Docker desktop is just a tool to make sure that the Docker Engine works correctly and is running. It includes a command line tool as well.
+
+We will look at a service called Docker Hub. This allows us to host our images on the web / in the cloud.
+
+Docker Compose is something we will have a look at also, this allows us to more complex containers.
+
+Another thing we will look at is Kubernetes, this will help us manage complex container rights.
