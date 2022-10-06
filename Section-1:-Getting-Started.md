@@ -59,6 +59,8 @@ Installation: [Read More](https://docs.docker.com/desktop/install/windows-instal
 
 If you are facing any difficulties installing Docker, you can have a look at this [playground](https://labs.play-with-docker.com/)
 
+Once you are done installing Docker desktop, launch the program and follow the onscreen instructions.
+
 # Docker overview.
 We have installed the Docker Engine. Docker Desktop installed it for us. The reason why we installed the Virtual Machine is because chances are good your native system does not support Docker so the VM is there just to run Docker.
 
@@ -69,3 +71,5 @@ We will look at a service called Docker Hub. This allows us to host our images o
 Docker Compose is something we will have a look at also, this allows us to more complex containers.
 
 Another thing we will look at is Kubernetes, this will help us manage complex container rights.
+
+# Our First Container
