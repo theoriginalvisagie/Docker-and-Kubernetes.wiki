@@ -17,3 +17,19 @@ To use an image from Docker Hub, navigate to any folder of your choosing and ope
 ```
 docker run node
 ```
+
+To ensure that this container has been created you can run the following command.
+```
+docker ps -a
+```
+
+To expose an interactive session run the following command:
+```
+docker run -it node
+```
+
+Once you are here you can run basic node commands. Node is still running in the container however it is now exposed to us.
+
+Images are used behind the scenes to hold all the logic a container needs and then we run an image toe create instances of it.
+
+You can have more than one container running off of one image at the same time.
