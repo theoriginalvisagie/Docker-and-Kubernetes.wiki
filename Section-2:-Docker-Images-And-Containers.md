@@ -1,1 +1,9 @@
-#yes
+As we know we have containers with Docker, however, we also have images.
+
+To Recap: a container is a running unit of software, you run the container in the end. It is a small package that contains your app and it's environment that you need to run it.
+
+What is an image?
+
+The image contains the tools/code for you to run the project. We use an image to specify how the code needs to be run. You can create an image once and then run multiple containers based off of that image.
+
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/67701001/194748111-bcb7ea36-cdec-4a63-b4c4-dbe34431e7f5.png)
